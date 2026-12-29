@@ -1,6 +1,6 @@
 /* VeriTrust Fleet iPad app — lists from Airtable. Regenerated when drivers/trucks change. */
 window.FLEET_DATA={
- "updated": "2026-12-27T03:57Z",
+ "updated": "2026-12-29T06:12Z",
  "webhook": "https://hooks.airtable.com/workflows/v1/genericWebhook/app1TTblDfyYoWyiA/wflcsBjW5djHCQzoF/wtrAJVMfdIus5Qceq",
  "pinHash": "27b06da2d276152e0952f85805692a5e8bac164c5f805eccf2183acb87fa9cc7",
  "filesEnabled": true,
@@ -110,6 +110,12 @@ window.FLEET_DATA={
    "status": "Active"
   },
   {
+   "id": "recpDBmSa33SSyESw",
+   "name": "Malcolm Austin",
+   "facilityId": "recRb22Q5h64hQpEZ",
+   "status": "Active"
+  },
+  {
    "id": "recRj3QfkFx6LgRQF",
    "name": "Marcos Pedraza",
    "facilityId": "rec9H145bIJjf0uf1",
@@ -124,6 +130,12 @@ window.FLEET_DATA={
   {
    "id": "recaARdtWRwZlUOHl",
    "name": "Ruben Nungaray",
+   "facilityId": "recRb22Q5h64hQpEZ",
+   "status": "Active"
+  },
+  {
+   "id": "recleXEvvPTlJPz9J",
+   "name": "Terrence Walker",
    "facilityId": "recRb22Q5h64hQpEZ",
    "status": "Active"
   }
